@@ -27,7 +27,7 @@ To debug in IntelliJ Idea, open the 'Maven Projects' tool window (View
 'Debug' option is available in the context menu for the task.
 */
 
-version = "2024.12"
+version = "2026.3"
 
 project {
 
@@ -89,6 +89,7 @@ object Build : BuildType({
 
     features {
         perfmon {
+            param("teamcity.perfmon.feature.enabled", "true")
         }
     }
 })
